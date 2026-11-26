@@ -125,15 +125,14 @@
   if(tb){
     tb.innerHTML = ts.length ? ts.map(function(t){
       return '<blockquote class="testi">' + ic('quote') + '<p>' + esc(t.texto) + '</p><footer>' + esc(t.autor) + (t.vinculo ? ' · ' + esc(t.vinculo) : '') + '</footer></blockquote>';
-    }).join('') :
-    '<div class="empty">' + ic('chat') + '<strong>Histórias de superação em breve</strong>Aqui entrarão os relatos em texto ou vídeo de praticantes e familiares.<small>Só serão publicados com autorização por escrito de cada pessoa.</small></div>';
+    }).join('') : '';
   }
 
   /* Prestação de contas */
   var lb = $('#ledgerBox'), dn = DB.doacoes || [];
   if(lb){
     if(!dn.length){
-      lb.innerHTML = '<div class="empty">' + ic('doc') + '<strong>Primeiro relatório em breve</strong>As entradas e saídas de recursos serão publicadas aqui, com comprovantes.<small>Nenhum valor foi lançado ainda.</small></div>';
+      lb.innerHTML = '';
     } else {
       var fmt = function(v){ return Number(v).toLocaleString('pt-BR', {style:'currency', currency:'BRL'}); };
       var ent = 0, sai = 0;

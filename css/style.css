@@ -341,6 +341,7 @@ h1,h2,h3,h4{font-family:'Fraunces','Montserrat',Georgia,serif;line-height:1.14;l
 .footer__brand .logo__txt small{color:rgba(255,255,255,.65)}
 .footer__brand .logo__mark{background:var(--terra)}
 .footer__slogan{max-width:420px}
+.footer__inst{display:block;width:auto;height:72px;background:transparent}
 .acc-list{display:grid;grid-template-columns:repeat(4,1fr);gap:0 34px;align-items:start;margin-top:10px}
 .acc{border-bottom:1px solid rgba(255,255,255,.14)}
 .acc__btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;background:none;border:0;cursor:pointer;padding:20px 0;text-align:left;color:#fff;font-family:'Inter',sans-serif;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;transition:color .25s}
